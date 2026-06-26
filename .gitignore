@@ -1,0 +1,16 @@
+# 依赖
+node_modules/
+dist/
+
+# Rust / Tauri 构建产物
+src-tauri/target/
+src-tauri/gen/
+
+# 系统 / 编辑器
+.DS_Store
+*.log
+.idea/
+.vscode/
+
+# ffmpeg sidecar 二进制（体积大，由 scripts/fetch-ffmpeg.sh 按需下载）
+src-tauri/binaries/
